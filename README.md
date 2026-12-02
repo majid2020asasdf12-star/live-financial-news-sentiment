@@ -1,5 +1,7 @@
 # Live Financial News Sentiment Analysis
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/majid2020asasdf12-star/live-financial-news-sentiment/blob/main/live_financial_news.ipynb)
+
 A Python project that collects English-language business news from BBC Business RSS and classifies headline sentiment with a pretrained FinBERT model.
 
 ## Features
